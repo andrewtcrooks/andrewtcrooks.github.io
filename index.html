@@ -23,6 +23,12 @@ contact_href: "#contact"
     .contact-options h2 { text-align: center; }
     /* Keep the product cards close under the hero */
     .products-hero { margin-bottom: var(--space-xl); }
+    /* Banner bleeds to the hero's edges: one panel per product, in card order */
+    .hero-banner {
+        display: block; height: auto; max-width: none;
+        width: calc(100% + 2 * var(--space-xl));
+        margin: calc(-1 * var(--space-3xl)) calc(-1 * var(--space-xl)) var(--space-xl);
+    }
     /* Even line lengths when the headline or the line under it wraps */
     .products-hero h1, .products-hero p { text-wrap: balance; }
     .products-grid { padding-top: 0; gap: var(--space-xl); }
@@ -39,10 +45,15 @@ contact_href: "#contact"
     }
     @media (max-width: 768px) {
         .products-hero { padding: var(--space-2xl) var(--space-lg); }
+        .hero-banner {
+            width: calc(100% + 2 * var(--space-lg));
+            margin: calc(-1 * var(--space-2xl)) calc(-1 * var(--space-lg)) var(--space-lg);
+        }
     }
 </style>
 
 <section class="products-hero">
+    <img class="hero-banner" src="/assets/images/home-banner.svg" alt="" width="1200" height="290">
     <h1>Built for Northwest Washington businesses.</h1>
     <p>DataNova Consulting LLC is a veteran-owned business in Sedro-Woolley, Washington. Here is what we offer.</p>
 </section>
