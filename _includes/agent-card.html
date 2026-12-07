@@ -1,0 +1,20 @@
+<!-- _includes/agent-card.html: one card for an entry of _data/agents.yml.
+     Pass the entry as "agent"; pass details=true to add the three-line list. -->
+<div class="product-card agent-card" id="{{ include.agent.id }}">
+    <div class="product-badge agent-badge agent-badge-{{ include.agent.status }}">{{ include.agent.badge }}</div>
+    <div class="product-icon">
+        <i class="fas {{ include.agent.icon }}"></i>
+    </div>
+    <h2>{{ include.agent.name }}</h2>
+    <p class="product-description">{{ include.agent.job }}</p>
+    {% if include.details %}
+    <p class="agent-does-label"><strong>{{ include.agent.does_label }}</strong></p>
+    <ul class="product-features-mini">
+        {% for line in include.agent.does %}
+        <li><i class="fas fa-check"></i> {{ line }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    <p class="product-audience"><strong>For:</strong> {{ include.agent.audience }}</p>
+    <a href="{{ include.agent.url }}" class="cta cta-primary">{{ include.agent.link_text }}</a>
+</div>

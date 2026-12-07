@@ -1,0 +1,65 @@
+# Agents shown on the homepage (index.html) and on the Agents page (agents.html):
+# one card per entry, in this order. This file is the single list of what we offer
+# as agents: a new agent needs one entry here, and its own page only if it has one.
+# Prices and long details belong on the agent's own page, not here.
+#
+#   name         card heading
+#   id           anchor on the Agents page (/agents.html#id), lowercase, no spaces
+#   status       available | pilot | building
+#   badge        short label shown on the card for that status
+#   icon         Font Awesome solid icon name (the "fas" class is added by the template)
+#   job          the one job it does, one sentence
+#   audience     who it is for, shown after "For:"
+#   does_label   heading over the list on the Agents page
+#   does         three short lines, shown on the Agents page only
+#   url          where the card's link goes: the agent's page, or a mailto for a list
+#   link_text    label of the card's one link
+#   page         true when url is a page of this site (adds it to sitemap.xml)
+
+- name: After-Hours Receptionist
+  id: receptionist
+  status: available
+  badge: Available now
+  icon: fa-phone
+  job: Answers your phone after hours in your company's name, books the job on your calendar and emails you the details.
+  audience: HVAC, heating and plumbing companies in Skagit, Whatcom, Snohomish and Island counties.
+  does_label: What it does
+  does:
+    - Picks up when your office is closed, in your company's name
+    - Books the job on your calendar
+    - Emails you the caller's details
+  url: /ai-receptionist.html
+  link_text: See how it works
+  page: true
+
+- name: Invoice Clerk
+  id: invoice-clerk
+  status: pilot
+  badge: Pilot spots open
+  icon: fa-file-invoice-dollar
+  job: Reads supplier invoices as they arrive by email, files the PDF and enters the bill in your books.
+  audience: Small businesses and solo consultants who type in supplier invoices by hand.
+  does_label: What it does
+  does:
+    - Runs on our own books every day (ERPNext)
+    - Files each PDF where you can find it again
+    - Reports every invoice it handled and every one it could not read
+  url: "mailto:sales@datanovaconsulting.com?subject=Invoice%20Clerk%20pilot"
+  link_text: Ask about a pilot
+  page: false
+
+- name: Bid Scout
+  id: bid-scout
+  status: building
+  badge: Early list open
+  icon: fa-binoculars
+  job: Reads new government bid postings every morning, matches them to what your company does and tells you which ones are worth a bid.
+  audience: Small businesses that sell to federal, state or local government.
+  does_label: What it will do
+  does:
+    - Answer "what do we bid today?" with a short ranked list
+    - Give the due date, the set-aside type and the reason each pick fits
+    - Keep a log of what it looked at and what it passed on
+  url: "mailto:sales@datanovaconsulting.com?subject=Bid%20Scout%20early%20list"
+  link_text: Join the early list
+  page: false

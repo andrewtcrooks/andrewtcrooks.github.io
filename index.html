@@ -1,7 +1,7 @@
 ---
 layout: default
-title: DataNova Consulting | After-Hours AI Receptionist and Contractor X-Dates
-description: Veteran-owned in Sedro-Woolley, Washington. An after-hours AI receptionist for HVAC and trades, and weekly contractor X-date lists for insurance agencies.
+title: DataNova Consulting | AI Agents for Small Business
+description: Veteran-owned in Sedro-Woolley, Washington. AI agents that each do one job for a small business. Answer the phone after hours, enter supplier invoices, find government bids.
 contact_href: "#contact"
 ---
 
@@ -35,6 +35,12 @@ contact_href: "#contact"
     /* Sized so a product name stays whole in a narrow card */
     .product-card h2 { font-size: var(--text-2xl); margin-bottom: var(--space-sm); }
     .product-card .cta { justify-content: center; }
+    /* The badge sits on the card's top edge, so the agent row needs room above it */
+    .agents-grid { padding-top: var(--space-lg); }
+    .agent-badge-building { background: linear-gradient(135deg, var(--text-muted), var(--text-dim)); }
+    .agents-more { text-align: center; margin: var(--space-lg) 0 var(--space-2xl); }
+    .rook-strip h2, .also-heading { text-align: center; }
+    .also-heading { margin: var(--space-2xl) 0 var(--space-xl); }
     @media (min-width: 769px) {
         /* Hero, cards and contact share one column: two cards fill the row,
            and a third still fits on the same row at desktop width */
@@ -54,11 +60,30 @@ contact_href: "#contact"
 
 <section class="products-hero">
     <img class="hero-banner" src="/assets/images/home-banner.svg" alt="" width="1200" height="290">
-    <h1>Built for Northwest Washington businesses.</h1>
-    <p>DataNova Consulting LLC is a veteran-owned business in Sedro-Woolley, Washington. Here is what we offer.</p>
+    <h1>AI agents that each do one job for your business.</h1>
+    <p>DataNova Consulting LLC is a veteran-owned business in Sedro-Woolley, Washington. We set the agent up, keep it running, and you deal with one person.</p>
+</section>
+
+<!-- One card per entry in _data/agents.yml -->
+<div class="products-grid agents-grid">
+    {% for agent in site.data.agents %}
+    {% include agent-card.html agent=agent %}
+    {% endfor %}
+</div>
+<p class="agents-more"><a href="/agents.html">What each agent does <i class="fas fa-arrow-right"></i></a></p>
+
+<section class="rook-strip">
+    <div class="container">
+        <h2>Want the whole office?</h2>
+        <p class="section-intro">Rook CEO is the system we run DataNova on: a team of AI workers on one board, with a daily report of what got done and what is stuck. It is not for sale yet.</p>
+        <p style="text-align: center; margin-bottom: 0;">
+            <a href="https://rookceo.com/start.html" class="cta cta-secondary">Join the Rook CEO waitlist</a>
+        </p>
+    </div>
 </section>
 
 <!-- One card per entry in _data/products.yml -->
+<h2 class="also-heading">Also from DataNova</h2>
 <div class="products-grid">
     {% for product in site.data.products %}
     <div class="product-card">
