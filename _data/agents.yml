@@ -1,10 +1,11 @@
-# Agents shown on the homepage (index.html) and on the Agents page (agents.html):
-# one card per entry, in this order. This file is the single list of what we offer
-# as agents: a new agent needs one entry here, and its own page only if it has one.
-# Prices and long details belong on the agent's own page, not here.
+# Every agent we offer, in one list. The homepage (index.html) and the Agents page
+# (agents.html) both build from it: one card per entry, in this order, under the
+# heading of its group. A new agent needs one entry here, and its own page only if
+# it has one. Prices and long details belong on the agent's own page, not here.
 #
 #   name         card heading
 #   id           anchor on the Agents page (/agents.html#id), lowercase, no spaces
+#   group        business | government (the section the card appears in)
 #   status       available | pilot | building
 #   badge        short label shown on the card for that status
 #   icon         Font Awesome solid icon name (the "fas" class is added by the template)
@@ -18,6 +19,7 @@
 
 - name: After-Hours Receptionist
   id: receptionist
+  group: business
   status: available
   badge: Available now
   icon: fa-phone
@@ -32,8 +34,26 @@
   link_text: See how it works
   page: true
 
+- name: Contractor Lead Scout
+  id: lead-scout
+  group: business
+  status: available
+  badge: Available now
+  icon: fa-calendar-day
+  job: Finds every licensed contractor in your counties whose liability policy renews in the next 90 days and sends you the list every Monday.
+  audience: Insurance agencies in Northwest Washington.
+  does_label: What it does
+  does:
+    - Reads Washington L&amp;I public records, refreshed daily
+    - Lists carrier, agency, owner, phone and trade for each contractor
+    - Takes your own clients out before every send
+  url: /contractor-xdates.html
+  link_text: See what you get
+  page: true
+
 - name: Invoice Clerk
   id: invoice-clerk
+  group: business
   status: pilot
   badge: Pilot spots open
   icon: fa-file-invoice-dollar
@@ -50,6 +70,7 @@
 
 - name: Bid Scout
   id: bid-scout
+  group: government
   status: building
   badge: Early list open
   icon: fa-binoculars
@@ -63,3 +84,20 @@
   url: "mailto:sales@datanovaconsulting.com?subject=Bid%20Scout%20early%20list"
   link_text: Join the early list
   page: false
+
+- name: On-Site Document Agents
+  id: document-agents
+  group: government
+  status: available
+  badge: By contract
+  icon: fa-landmark
+  job: Agents that process, sort and search your documents on your own hardware, built by a veteran-owned small business.
+  audience: Federal agencies, contracting officers and prime contractors.
+  does_label: What they do
+  does:
+    - Run on your hardware, inside your network
+    - Process and index documents so staff can search them
+    - Delivered as a scoped contract or subcontract
+  url: /government.html
+  link_text: See capabilities
+  page: true

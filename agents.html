@@ -15,6 +15,7 @@ description: The AI agents DataNova Consulting sets up and runs for small busine
     .agent-does-label { margin-bottom: var(--space-xs); }
     .agent-badge-building { background: linear-gradient(135deg, var(--text-muted), var(--text-dim)); }
     .how-it-goes h2, .rook-strip h2 { text-align: center; }
+    .group-heading { text-align: center; margin: var(--space-xl) 0 var(--space-md); }
     @media (min-width: 769px) {
         .agents-grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); max-width: none; }
     }
@@ -22,15 +23,11 @@ description: The AI agents DataNova Consulting sets up and runs for small busine
 
 <section class="products-hero">
     <h1>One agent, one job.</h1>
-    <p>Each agent below does a single job for a small business. The label on each card says where it stands today: available, in pilot, or still being built.</p>
+    <p>Each agent below does a single job, for a business or for government work. The label on each card says where it stands today.</p>
 </section>
 
-<!-- One card per entry in _data/agents.yml -->
-<div class="products-grid agents-grid">
-    {% for agent in site.data.agents %}
-    {% include agent-card.html agent=agent details=true %}
-    {% endfor %}
-</div>
+<!-- One card per entry in _data/agents.yml, grouped: business, then government -->
+{% include agent-groups.html details=true %}
 
 <section class="why-us how-it-goes">
     <div class="container">

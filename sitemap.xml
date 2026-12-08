@@ -26,13 +26,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-{% endif %}{% endfor %}{% for product in site.data.products %}  <url>
-    <loc>{{ site.url }}{{ product.url }}</loc>
-    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-{% endfor %}  <url>
+{% endif %}{% endfor %}  <url>
     <loc>{{ site.url }}/privacy.html</loc>
     <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
     <changefreq>yearly</changefreq>
