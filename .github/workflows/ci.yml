@@ -25,11 +25,14 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      # Links to our own domain (canonical tags) are checked against the build, not the
+      # live site, so a page that is new in this change does not fail as a 404.
       - name: Check HTML and links
         run: |
           bundle exec htmlproofer ./_site \
             --ignore-urls "/calendly.com/,/fonts.googleapis.com/,/fonts.gstatic.com/,/cdnjs.cloudflare.com/,/umami.datanovaconsulting.com/,/api.fontshare.com/,/buy.stripe.com/,/linkedin.com/,/github.com/" \
             --ignore-status-codes "403,429" \
+            --swap-urls '^https\://datanovaconsulting\.com/:/' \
             --allow-missing-href \
             --no-enforce-https
 

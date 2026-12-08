@@ -1,0 +1,18 @@
+<!-- _includes/agent-groups.html: the agents of _data/agents.yml as two sections,
+     business first, then government. Pass details=true to add each card's list. -->
+{% assign business = site.data.agents | where: "group", "business" %}
+{% assign government = site.data.agents | where: "group", "government" %}
+
+<h2 class="group-heading" id="business">For business</h2>
+<div class="products-grid agents-grid">
+    {% for agent in business %}
+    {% include agent-card.html agent=agent details=include.details %}
+    {% endfor %}
+</div>
+
+<h2 class="group-heading" id="government">For government</h2>
+<div class="products-grid agents-grid">
+    {% for agent in government %}
+    {% include agent-card.html agent=agent details=include.details %}
+    {% endfor %}
+</div>

@@ -1,0 +1,73 @@
+---
+layout: default
+title: AI Agents | DataNova Consulting
+description: The AI agents DataNova Consulting sets up and runs for small businesses. Each one does one job, and each card says whether it is available, in pilot or still being built.
+---
+
+<style>
+    [id] { scroll-margin-top: 110px; }
+    .products-hero { margin-bottom: var(--space-xl); }
+    .products-hero h1, .products-hero p { text-wrap: balance; }
+    /* The badge sits on the card's top edge, so the row needs room above it */
+    .agents-grid { padding-top: var(--space-lg); gap: var(--space-xl); }
+    .agent-card h2 { font-size: var(--text-2xl); margin-bottom: var(--space-sm); }
+    .agent-card .cta { justify-content: center; }
+    .agent-does-label { margin-bottom: var(--space-xs); }
+    .agent-badge-building { background: linear-gradient(135deg, var(--text-muted), var(--text-dim)); }
+    .how-it-goes h2, .rook-strip h2 { text-align: center; }
+    .group-heading { text-align: center; margin: var(--space-xl) 0 var(--space-md); }
+    @media (min-width: 769px) {
+        .agents-grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); max-width: none; }
+    }
+</style>
+
+<section class="products-hero">
+    <h1>One agent, one job.</h1>
+    <p>Each agent below does a single job, for a business or for government work. The label on each card says where it stands today.</p>
+</section>
+
+<!-- One card per entry in _data/agents.yml, grouped: business, then government -->
+{% include agent-groups.html details=true %}
+
+<section class="why-us how-it-goes">
+    <div class="container">
+        <h2>How it goes</h2>
+        <div class="why-grid">
+            <div class="why-item">
+                <i class="fas fa-comments"></i>
+                <h3>1. We talk</h3>
+                <p>You tell us how the job gets done today. If an agent will not help, we say so.</p>
+            </div>
+            <div class="why-item">
+                <i class="fas fa-wrench"></i>
+                <h3>2. We set it up</h3>
+                <p>We connect the agent to the tools you already use and test it with you before it goes live.</p>
+            </div>
+            <div class="why-item">
+                <i class="fas fa-clipboard-check"></i>
+                <h3>3. We run it</h3>
+                <p>We keep it working, and you deal with one person in Sedro-Woolley.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="rook-strip">
+    <div class="container">
+        <h2>Want the whole office?</h2>
+        <p class="section-intro">Rook CEO is the system we run DataNova on: a team of AI workers on one board, with a daily report of what got done and what is stuck. It is not for sale yet.</p>
+        <p style="text-align: center; margin-bottom: 0;">
+            <a href="https://rookceo.com/start.html" class="cta cta-secondary">Join the Rook CEO waitlist</a>
+        </p>
+    </div>
+</section>
+
+<section class="contact-options" id="contact">
+    <div class="container">
+        <h2 style="text-align: center;">Contact</h2>
+        <p class="section-intro">Questions? Email <a href="mailto:sales@datanovaconsulting.com">sales@datanovaconsulting.com</a>. We reply within one business day.</p>
+        <p style="text-align: center; margin-bottom: 0;">
+            <a href="mailto:sales@datanovaconsulting.com" class="cta cta-secondary"><i class="fas fa-envelope"></i> Email Us</a>
+        </p>
+    </div>
+</section>
