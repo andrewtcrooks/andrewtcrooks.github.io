@@ -64,7 +64,7 @@
     <circle class="fl" cx="0" cy="0" r="50"/>
     <circle class="ln" cx="0" cy="0" r="50"/>
     <!-- handset: curved grip with an earpiece and a mouthpiece, tilted -->
-    <g transform="translate(0 3) rotate(-40)">
+    <g transform="translate(3 3) rotate(-130)">
       <path d="M-25,-2 Q0,-24 25,-2" fill="none" stroke="#f59e0b" stroke-width="11" stroke-linecap="round"/>
       <rect class="au" x="-37" y="-5" width="22" height="20" rx="6"/>
       <rect class="au" x="15" y="-5" width="22" height="20" rx="6"/>
