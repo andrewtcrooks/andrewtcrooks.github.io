@@ -63,8 +63,11 @@
     <!-- phone -->
     <circle class="fl" cx="0" cy="0" r="50"/>
     <circle class="ln" cx="0" cy="0" r="50"/>
-    <g transform="translate(-88 -40) translate(-21 -24) scale(1.2)">
-      <path class="au" d="M72,20 c-4,0 -7,3 -7,7 c0,22 18,40 40,40 c4,0 7,-3 7,-7 v-9 c0,-3 -2,-5 -5,-6 l-9,-2 c-2,-0.5 -4,0.3 -5,2 l-3,4 c-8,-4 -14,-10 -18,-18 l4,-3 c1.7,-1 2.5,-3 2,-5 l-2,-9 c-0.6,-3 -2.8,-5 -5.6,-5 z"/>
+    <!-- handset: curved grip with an earpiece and a mouthpiece, tilted -->
+    <g transform="translate(0 3) rotate(-40)">
+      <path d="M-25,-2 Q0,-24 25,-2" fill="none" stroke="#f59e0b" stroke-width="11" stroke-linecap="round"/>
+      <rect class="au" x="-37" y="-5" width="22" height="20" rx="6"/>
+      <rect class="au" x="15" y="-5" width="22" height="20" rx="6"/>
     </g>
     <!-- sound waves -->
     <path class="ln" d="M62,-22 a32,32 0 0 1 0,44 M76,-36 a52,52 0 0 1 0,72" stroke-width="3" opacity="0.8"/>
