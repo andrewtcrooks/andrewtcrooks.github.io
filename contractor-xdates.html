@@ -1,44 +1,131 @@
 ---
 layout: default
-title: Contractor X-Dates for NW Washington Insurance Agencies | DataNova Consulting
-description: Weekly list of licensed contractors in Skagit, Whatcom, Snohomish and Island counties whose liability policy expires in the next 90 days, with carrier and agency, from Washington L&I public records. Your own book removed.
+title: Contractor Prospecting Agent for Insurance Agencies | DataNova Consulting
+description: A guided AI prospecting workspace for Northwest Washington insurance agencies. It prioritizes today's contractor calls, remembers outcomes across chats and keeps human producers in control.
 ---
 
-<div class="hero">
-    <h1>Contractor X-dates, every Monday</h1>
-    <p>Every licensed contractor in Skagit, Whatcom, Snohomish and Island counties whose liability policy expires in the next 90 days. Carrier, agency, owner, phone, trade. Your own clients removed.</p>
-    <p><a class="cta" href="mailto:sales@datanovaconsulting.com?subject=X-date%20sample">Email for this week's sample</a></p>
+<style>
+    .prospecting-hero { max-width: 980px; margin: 0 auto; }
+    .prospecting-hero .hero-kicker { color: var(--primary-color); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .prospecting-hero .hero-note { font-size: 1rem; }
+    .agent-demo { max-width: 920px; margin: -1.5rem auto 4rem; padding: 0 1.25rem; position: relative; z-index: 2; }
+    .agent-window { background: #0b1220; border: 1px solid #334155; border-radius: 18px; box-shadow: 0 24px 70px rgb(2 6 23 / 35%); overflow: hidden; }
+    .agent-window-bar { display: flex; align-items: center; justify-content: space-between; padding: .9rem 1.1rem; background: #111827; border-bottom: 1px solid #334155; color: #cbd5e1; font-size: .9rem; }
+    .agent-window-status { color: #86efac; }
+    .agent-chat { padding: 1.25rem; display: grid; gap: 1rem; }
+    .agent-message { max-width: 82%; padding: 1rem 1.1rem; border-radius: 14px; line-height: 1.55; }
+    .agent-message.user { justify-self: end; background: #2563eb; color: white; border-bottom-right-radius: 4px; }
+    .agent-message.assistant { justify-self: start; background: #1e293b; color: #e2e8f0; border-bottom-left-radius: 4px; }
+    .agent-message strong { color: inherit; }
+    .agent-memory { color: #94a3b8; font-size: .88rem; margin-top: .65rem; }
+    .workflow-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
+    .workflow-step { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem; }
+    .workflow-step span { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--primary-color); color: white; font-weight: 700; margin-bottom: .75rem; }
+    .workflow-step h3 { margin-bottom: .5rem; }
+    .workflow-step p { margin-bottom: 0; }
+    .human-loop { max-width: 800px; margin: 0 auto; padding: 1.5rem; border-left: 4px solid var(--primary-color); background: var(--card-bg); }
+    @media (max-width: 800px) {
+        .workflow-grid { grid-template-columns: 1fr 1fr; }
+        .agent-message { max-width: 94%; }
+    }
+    @media (max-width: 520px) {
+        .workflow-grid { grid-template-columns: 1fr; }
+    }
+</style>
+
+<div class="hero prospecting-hero">
+    <p class="hero-kicker">Available now</p>
+    <h1>Your producers start with a plan—not another spreadsheet.</h1>
+    <p>The Contractor Prospecting Agent turns Washington contractor insurance signals into a daily calling agenda, guides the work and remembers what happened. Your staff makes the calls and decisions.</p>
+    <p><a class="cta" href="mailto:sales@datanovaconsulting.com?subject=Contractor%20Prospecting%20Agent%20walkthrough">Ask to see the guided workflow</a></p>
+    <p class="hero-note">For independent insurance agencies serving contractors in Skagit, Whatcom, Snohomish and Island counties.</p>
 </div>
+
+<section class="agent-demo" aria-label="Example conversation with the Contractor Prospecting Agent">
+    <div class="agent-window">
+        <div class="agent-window-bar">
+            <strong>Contractor Prospecting Agent</strong>
+            <span class="agent-window-status">● Ready</span>
+        </div>
+        <div class="agent-chat">
+            <div class="agent-message user">What is on the agenda today?</div>
+            <div class="agent-message assistant">
+                <strong>Start with these 8 calls.</strong> Three contractors are inside 60 days of renewal, two need follow-ups from yesterday and three are newly licensed in your target trades. I will give you the context and next step for each one.
+                <div class="agent-memory">I remembered yesterday's outcomes even though this is a new chat.</div>
+            </div>
+            <div class="agent-message user">The first one renewed with their current agent. Not interested.</div>
+            <div class="agent-message assistant">Recorded. I will take them out of today's queue and move you to the next call. The next contractor has no prior contact history and renews sooner.</div>
+            <div class="agent-message user">How did this week go?</div>
+            <div class="agent-message assistant">Here is your weekly summary: calls completed, responses, follow-ups due and contractors that moved to quoting. I can also show where the team stopped and what should happen next.</div>
+        </div>
+    </div>
+</section>
+
+<section class="faq-section">
+    <div class="container" style="max-width: 1050px;">
+        <h2 style="text-align: center;">A workday your team can simply follow</h2>
+        <p class="section-intro">The agent handles prioritization and continuity. A licensed producer or employee still handles every call, judgment and customer interaction.</p>
+        <div class="workflow-grid">
+            <div class="workflow-step">
+                <span>1</span>
+                <h3>Ask for today's agenda</h3>
+                <p>The agent ranks the next contractors and follow-ups instead of handing your team an undifferentiated list.</p>
+            </div>
+            <div class="workflow-step">
+                <span>2</span>
+                <h3>Work one prospect</h3>
+                <p>Your employee gets the relevant business, renewal and prior-contact context before making the call.</p>
+            </div>
+            <div class="workflow-step">
+                <span>3</span>
+                <h3>Report the outcome</h3>
+                <p>Tell the agent what happened in plain language: interested, renewed, call back Friday or do not contact.</p>
+            </div>
+            <div class="workflow-step">
+                <span>4</span>
+                <h3>Keep moving</h3>
+                <p>The agent records the result, schedules the next action and brings up the next best prospect.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="why-us">
+    <div class="container" style="max-width: 900px;">
+        <h2 style="text-align: center;">New chat, same working memory</h2>
+        <p class="section-intro">Chats are saved so your team can revisit them, but the workflow does not depend on finding an old thread. Start a new chat and the agent recalls the important prospect history, commitments, exclusions and follow-ups it needs to continue the work.</p>
+        <div class="human-loop">
+            <h3>Human in the loop by design</h3>
+            <p>The agent does not call, bind coverage, quote a policy or make a producer's judgment. It removes the blank-page problem: who to contact, why today, what happened last time and what should happen next. Your people stay responsible for the actual relationship.</p>
+        </div>
+    </div>
+</section>
 
 <section class="faq-section">
     <div class="container" style="max-width: 800px;">
         <div class="faq-grid" style="grid-template-columns: 1fr;">
             <div class="faq-item">
-                <h3>What you get</h3>
-                <p>A spreadsheet: the current file the day your invoice is paid, then a refreshed file every Monday for 3 months. One row per contractor: company, owner, phone, city, trade, years licensed, current carrier, current agency, liability limit, policy expiration and days left. Two more tabs list contractors licensed in the last 14 days and policy cancellations filed with L&amp;I. Filter by trade or city in the sheet.</p>
+                <h3>What feeds the agent</h3>
+                <p>Washington Department of Labor &amp; Industries contractor registration records provide policy renewal, carrier, agency, owner, phone, trade and licensing signals. Your agency's own clients are excluded. Your team's reported outcomes become the private work history that guides future agendas.</p>
             </div>
             <div class="faq-item">
-                <h3>Where it comes from</h3>
-                <p>Washington State Department of Labor &amp; Industries contractor registration records, published as public-domain open data and refreshed daily. Contractors must keep liability insurance and a bond on file to stay registered, so the state records every carrier and every expiration date. We filter, join and schedule it. Nothing is scraped and no consumer data is involved.</p>
+                <h3>What your team sees</h3>
+                <p>A private browser-based chat workspace, saved conversations, a fresh-chat memory of important prior information and a guided daily queue. Staff can ask questions in ordinary language instead of filtering and rebuilding spreadsheets, including a plain-language summary of calls made, outcomes, follow-ups due and pipeline movement whenever they ask for one.</p>
             </div>
             <div class="faq-item">
-                <h3>Why renewal dates</h3>
-                <p>A contractor takes a competing quote in the 60 to 90 days before renewal and almost never otherwise. In Skagit County alone, 247 contractor policies renew in the next 90 days (state data, November 11, 2026). 46 of those contractors list no agency at all: they bought online or direct.</p>
+                <h3>What this is meant to improve</h3>
+                <p>Consistent prospecting, timely follow-up and the number of useful attempts your team completes. It is a workflow tool, not a promise that a contractor will buy or switch coverage.</p>
             </div>
             <div class="faq-item">
-                <h3>Your own clients</h3>
-                <p>Tell us your agency name as it appears on your clients' L&amp;I filings. We remove that book before every send, so every row is a prospect.</p>
-            </div>
-            <div class="faq-item">
-                <h3>Price</h3>
-                <p>One county, all trades: $399. All four counties: $649. Either one is a single payment for the current file and a refreshed file every Monday for 3 months, counted from the day the invoice is paid. Paid up front by invoice, by bank transfer or card. Washington sales tax is added.</p>
-                <p>The sample is free: 15 rows cut from the same file, so you can check them against L&amp;I's Verify page before you buy. If a row doesn't match the state record, we fix it and add a week to your term. The sale is final once the file is sent.</p>
-                <p>One agency per county: $1,950 for 12 months of Monday files, $3,900 for Snohomish. Available only while no other agency is already getting that county's file. The first paid invoice holds it.</p>
+                <h3>Three-month access</h3>
+                <p><strong>One county: $399. All four counties: $649.</strong></p>
+                <p>Either option covers three months of agent access and refreshed contractor records. Paid up front by invoice; Washington sales tax is added. We configure your counties, target trades and existing-client exclusions before your service starts.</p>
             </div>
             <div class="faq-item">
                 <h3>Who we are</h3>
-                <p>DataNova Consulting LLC, Sedro-Woolley, Washington. Veteran-owned. Questions and samples: <a href="mailto:sales@datanovaconsulting.com">sales@datanovaconsulting.com</a>.</p>
+                <p>DataNova Consulting LLC, Sedro-Woolley, Washington. Veteran-owned. Questions and access: <a href="mailto:sales@datanovaconsulting.com">sales@datanovaconsulting.com</a>.</p>
             </div>
         </div>
+        <p style="text-align: center; margin-top: 2rem;"><a class="cta" href="mailto:sales@datanovaconsulting.com?subject=Contractor%20Prospecting%20Agent%20walkthrough">Ask for a walkthrough</a></p>
     </div>
 </section>

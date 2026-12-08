@@ -34,21 +34,21 @@
   link_text: See how it works
   page: true
 
-- name: Contractor Lead Scout
+- name: Contractor Prospecting Agent
   id: lead-scout
   group: business
   status: available
   badge: Available now
-  icon: fa-calendar-day
-  job: Finds every licensed contractor in your counties whose liability policy renews in the next 90 days and sends you the list every Monday.
-  audience: Insurance agencies in Northwest Washington.
+  icon: fa-comments
+  job: Gives your team today's contractor calls, remembers every outcome and keeps the next follow-up moving.
+  audience: Independent insurance agencies that sell contractor coverage in Northwest Washington.
   does_label: What it does
   does:
-    - Reads Washington L&amp;I public records, refreshed daily
-    - Lists carrier, agency, owner, phone and trade for each contractor
-    - Takes your own clients out before every send
+    - Opens with a prioritized agenda of contractors to contact today
+    - Remembers call outcomes and important context across new chats
+    - Guides the next call and follow-up while your staff stays in control
   url: /contractor-xdates.html
-  link_text: See what you get
+  link_text: See the guided workflow
   page: true
 
 - name: Invoice Clerk
