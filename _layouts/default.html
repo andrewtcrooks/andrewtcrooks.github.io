@@ -74,6 +74,31 @@
         <div class="stars stars-3"></div>
         <div class="cosmic-gradient"></div>
     </div>
+    <script>
+    // Scatter the stars at random over the whole window instead of repeating
+    // one 500x300 tile. Same density and look as the CSS tile, which stays as
+    // the fallback when scripts are off.
+    (function () {
+        var layers = document.querySelectorAll('.cosmic-bg .stars');
+        var area = window.innerWidth * window.innerHeight;
+        var perLayer = Math.max(24, Math.round(area / 150000 * 8));
+        for (var l = 0; l < layers.length; l++) {
+            var g = [];
+            for (var i = 0; i < perLayer; i++) {
+                var size = Math.random() < 0.5 ? 1 : 2;
+                var alpha = (0.2 + Math.random() * 0.3).toFixed(2);
+                g.push('radial-gradient(' + size + 'px ' + size + 'px at ' +
+                       (Math.random() * 100).toFixed(2) + '% ' + (Math.random() * 100).toFixed(2) +
+                       '%, rgba(255, 255, 255, ' + alpha + '), transparent)');
+            }
+            var s = layers[l].style;
+            s.backgroundImage = g.join(',');
+            s.backgroundRepeat = 'no-repeat';
+            s.backgroundSize = '100% 100%';
+            s.backgroundPosition = '0 0';
+        }
+    })();
+    </script>
 
     {% include header.html %}
     <main>

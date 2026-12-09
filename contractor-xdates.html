@@ -18,10 +18,17 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
     .agent-message.assistant { justify-self: start; background: #1e293b; color: #e2e8f0; border-bottom-left-radius: 4px; }
     .agent-message strong { color: inherit; }
     .agent-memory { color: #94a3b8; font-size: .88rem; margin-top: .65rem; }
-    .agenda-list { display: grid; gap: .45rem; margin: .8rem 0 0; padding: 0; list-style: none; }
-    .agenda-list li { padding: .55rem .7rem; border-radius: 8px; background: #0f172a; border: 1px solid #334155; }
-    .agenda-list b { color: #bfdbfe; }
+    .agenda-order { color: #94a3b8; font-size: .88rem; margin: .35rem 0 0; }
+    .agenda-list { display: grid; gap: .5rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+    .agenda-list li { padding: .65rem .8rem; border-radius: 8px; background: #0f172a; border: 1px solid #334155; overflow-wrap: anywhere; }
     .agenda-list li::before { content: none; display: none; }
+    .agenda-top { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem; }
+    .agenda-top b { color: #bfdbfe; }
+    .agenda-tag { font-size: .72rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; padding: .12rem .45rem; border-radius: 999px; background: #78350f; color: #fde68a; }
+    .agenda-tag.renew { background: #1e3a8a; color: #bfdbfe; }
+    .agenda-tag.new { background: #14532d; color: #bbf7d0; }
+    .agenda-facts { color: #cbd5e1; font-size: .88rem; margin-top: .3rem; }
+    .agenda-note { color: #94a3b8; font-size: .88rem; margin-top: .2rem; }
     .workflow-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
     .workflow-step { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem; }
     .workflow-step span { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--primary-color); color: white; font-weight: 700; margin-bottom: .75rem; }
@@ -39,7 +46,7 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
 
 <div class="hero prospecting-hero">
     <p class="hero-kicker">Available now</p>
-    <h1>Your producers start with a plan—not another spreadsheet.</h1>
+    <h1>Your producers start with a plan, not another spreadsheet.</h1>
     <p>The Contractor Prospecting Agent turns Washington contractor insurance signals into a daily calling agenda, guides the work and remembers what happened. Your staff makes the calls and decisions.</p>
     <p><a class="cta" href="mailto:sales@datanovaconsulting.com?subject=Contractor%20Prospecting%20Agent%20walkthrough">Ask to see the guided workflow</a></p>
     <p class="hero-note">For independent insurance agencies serving contractors in Skagit, Whatcom, Snohomish and Island counties. Your whole office shares one agent on your own organization page, up to 10 people included. First month free, then from $99/month.</p>
@@ -48,29 +55,62 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
 <section class="agent-demo" aria-label="Example conversation with the Contractor Prospecting Agent">
     <div class="agent-window">
         <div class="agent-window-bar">
-            <strong>Contractor Prospecting Agent · Example agenda with fictional names</strong>
+            <strong>Contractor Prospecting Agent · Example with made-up contractors</strong>
             <span class="agent-window-status">● Ready</span>
         </div>
         <div class="agent-chat">
             <div class="agent-message user">What is on the agenda today?</div>
             <div class="agent-message assistant">
                 <strong>Start with these 8 calls.</strong>
+                <p class="agenda-order">In priority order: promised callbacks and quotes first, then the soonest renewals, then new licenses. Contractors your coworkers are working are left off.</p>
                 <ul class="agenda-list">
-                    <li><b>1. North County Heating</b> — 42 days to renewal; ask for the owner.</li>
-                    <li><b>2. Valley Plumbing</b> — callback promised today at 10:00 AM.</li>
-                    <li><b>3. Island Mechanical</b> — newly licensed; no prior contact.</li>
-                    <li><b>4. Summit HVAC</b> — quote follow-up due from Tuesday.</li>
-                    <li><b>5. Cedar Electric</b> — 58 days to renewal; assigned to Maya.</li>
-                    <li><b>6. Sound Sheet Metal</b> — newly licensed in your target trade.</li>
-                    <li><b>7. Cascade Refrigeration</b> — prior voicemail; try once more today.</li>
-                    <li><b>8. Bayview Controls</b> — 63 days to renewal; assigned to Jordan.</li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag">Callback 10:00 AM</span><b>1. Valley Plumbing LLC</b></div>
+                        <div class="agenda-facts">Plumbing · Burlington · L&amp;I #VALLEPL812KS · (360) 555-0148 · policy ends Jan 19 (42 days)</div>
+                        <div class="agenda-note">Owner Ray asked for a call after his morning job. Wants a general liability quote.</div>
+                    </li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag">Quote follow-up</span><b>2. Summit HVAC Inc</b></div>
+                        <div class="agenda-facts">HVAC · Mount Vernon · L&amp;I #SUMMIHI877NM · (360) 555-0163 · policy ends Jan 30 (53 days)</div>
+                        <div class="agenda-note">Quote sent Tuesday. Ask if they have questions. Moved from Jordan's list, he's out today.</div>
+                    </li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag renew">Renews in 21 days</span><b>3. North Sound Roofing</b></div>
+                        <div class="agenda-facts">Roofing · Anacortes · L&amp;I #NORTHSR904PL · (360) 555-0112 · policy ends Dec 29</div>
+                        <div class="agenda-note">No prior contact. Ask for the owner.</div>
+                    </li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag renew">Renews in 34 days</span><b>4. Cedar Electric LLC</b></div>
+                        <div class="agenda-facts">Electrical · Bellingham · L&amp;I #CEDARE*921DB · (360) 555-0127 · policy ends Jan 11</div>
+                        <div class="agenda-note">No prior contact. Licensed 6 years, 4 employees.</div>
+                    </li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag renew">Renews in 47 days</span><b>5. Bayview Controls</b></div>
+                        <div class="agenda-facts">HVAC controls · Oak Harbor · L&amp;I #BAYVIC*833QR · (360) 555-0175 · policy ends Jan 24</div>
+                        <div class="agenda-note">Spoke Nov 18. Said call closer to renewal.</div>
+                    </li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag renew">Renews in 58 days</span><b>6. Cascade Refrigeration</b></div>
+                        <div class="agenda-facts">Refrigeration · Arlington · L&amp;I #CASCARF856TW · (360) 555-0139 · policy ends Feb 4</div>
+                        <div class="agenda-note">Voicemail Dec 2. Second try today, then wait two weeks.</div>
+                    </li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag new">New license</span><b>7. Island Mechanical</b></div>
+                        <div class="agenda-facts">Mechanical · Coupeville · L&amp;I #ISLANM*780HS · (360) 555-0184 · registered Dec 3</div>
+                        <div class="agenda-note">Brand new contractor. Needs a policy to keep the license active.</div>
+                    </li>
+                    <li>
+                        <div class="agenda-top"><span class="agenda-tag new">New license</span><b>8. Sound Sheet Metal</b></div>
+                        <div class="agenda-facts">Sheet metal · Marysville · L&amp;I #SOUNDSM799JC · (360) 555-0191 · registered Dec 4</div>
+                        <div class="agenda-note">New in your target trade. No agency on record yet.</div>
+                    </li>
                 </ul>
-                <div class="agent-memory">I remembered yesterday's outcomes even though this is a new chat.</div>
+                <div class="agent-memory">Contact and policy details come from public Washington L&amp;I contractor records. Notes are your team's own call history, remembered across new chats.</div>
             </div>
-            <div class="agent-message user">The first one renewed with their current agent. Not interested.</div>
-            <div class="agent-message assistant">Recorded. North County Heating is off the list until next year's renewal. Next up: Valley Plumbing. You promised them a call back at 10:00 AM.</div>
+            <div class="agent-message user">Valley Plumbing wants a quote on general liability. Call back Thursday.</div>
+            <div class="agent-message assistant">Saved. Valley Plumbing moves to quoting, with a reminder Thursday morning. Next up: Summit HVAC, (360) 555-0163. Jordan sent their quote Tuesday, so ask if they had questions.</div>
             <div class="agent-message user">How did this week go?</div>
-            <div class="agent-message assistant">Here is your weekly summary: calls completed, responses, follow-ups due and contractors that moved to quoting. I can also show where the team stopped and what should happen next.</div>
+            <div class="agent-message assistant">This week your team made 52 calls and reached 21 owners. 6 asked for a quote and 9 follow-ups are due next week. 14 said no and are parked until 60 days before their next renewal.</div>
         </div>
     </div>
 </section>
@@ -110,7 +150,7 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
         <p class="section-intro">Your agency gets its own organization page. Each employee signs in with an individual account, works from the same prospect history and sees the next calls assigned to them.</p>
         <div class="human-loop">
             <h3>Up to 10 employee accounts included</h3>
-            <p>The shared agent hands the next prospect to the right employee, keeps two people from calling the same contractor and keeps every outcome where the whole office can see it. Bigger team? Each employee account past 10 is $10/month.</p>
+            <p>Each person gets their own call list, and nobody sees a contractor a coworker is already working, so two people never call the same shop. A manager can send a prospect to a specific person, for example to cover someone's day off, and every outcome stays where the whole office can see it. Bigger team? Each employee account past 10 is $10/month.</p>
         </div>
     </div>
 </section>
@@ -144,7 +184,7 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
             <div class="faq-item">
                 <h3>Pricing</h3>
                 <p><strong>Your first month is free. After that: $99/month for one county or $199/month for all four local counties.</strong></p>
-                <p><strong>Or pay yearly:</strong> $990 for one county or $1,990 for all four, for 12 months paid up front after your free month. That's two months free.</p>
+                <p><strong>Or pay yearly:</strong> $990 for one county or $1,990 for all four, for 12 months paid up front after your free month. With your free first month, that's 13 months for the price of 10.</p>
                 <p>Monthly plans cancel anytime. Both options include refreshed contractor records, your private organization page and up to 10 employee accounts. Each additional employee account is $10/month. The four-county plan covers Skagit, Whatcom, Island and Snohomish counties. We configure your counties, target trades and existing-client exclusions before your service starts.</p>
             </div>
             <div class="faq-item">
