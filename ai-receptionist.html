@@ -1,7 +1,7 @@
 ---
 layout: default
-title: After-Hours AI Receptionist for HVAC &amp; Trades | DataNova Consulting
-description: Your phone answered at 2 AM. An after-hours AI receptionist for HVAC and trades in NW Washington that books the job and emails you the details. $299/mo, no setup fee. Call the demo.
+title: After-Hours Receptionist Agent for HVAC &amp; Trades | DataNova Consulting
+description: Your phone answered at 2 AM. An after-hours receptionist agent for HVAC and trades in NW Washington that books the job and emails you the details. First month free, then $299/mo.
 keywords: after hours answering service HVAC, AI receptionist, 24/7 phone answering contractor, Skagit County, Whatcom County, Snohomish County, Island County
 contact_href: "#contact"
 ---
@@ -13,18 +13,35 @@ contact_href: "#contact"
     .contact-grid > .contact-card { min-width: 0; }
     .contact-card .cta { white-space: normal; }
     .contact-options h2 { text-align: center; }
+    /* "What lands on your end": example email summary and calendar entry */
+    .your-end { padding: var(--space-2xl, 4rem) 0; }
+    .your-end h2 { text-align: center; }
+    .end-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 960px; margin: 2rem auto 0; }
+    .end-card { min-width: 0; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem 1.4rem; }
+    .end-card-label { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--primary-color); margin-bottom: .75rem; }
+    .end-subject { font-weight: 700; margin: 0 0 .9rem; }
+    .end-fields { display: grid; grid-template-columns: max-content 1fr; gap: .4rem .9rem; margin: 0; }
+    .end-fields dt { color: var(--text-muted); }
+    .end-fields dd { margin: 0; }
+    .end-event { border-left: 4px solid var(--primary-color); padding: .6rem .9rem; border-radius: 6px; background: rgba(127, 127, 127, .08); }
+    .end-event p { margin: 0 0 .35rem; }
+    .end-event-time { font-size: .9rem; color: var(--text-muted); }
+    .end-event-title { font-weight: 700; }
+    .end-event-notes { font-size: .92rem; }
+    .end-note { color: var(--text-muted); font-size: .92rem; margin: 1rem 0 0; }
+    @media (max-width: 760px) { .end-grid { grid-template-columns: 1fr; } }
 </style>
 
 <div class="hero" id="top">
     <h1>Your phone, answered at 2 AM.</h1>
-    <p>An after-hours AI receptionist for HVAC and trades in Skagit, Whatcom, Snohomish and Island counties. It answers in your company's name, books the job on your calendar and emails you the details. $299/month, no setup fee.</p>
+    <p>An after-hours receptionist agent for HVAC and trades. It answers in your company's name, books the job on your calendar and emails you the details. Your first month is free, so try it on real calls with no risk: if it doesn't work for your shop, cancel before the first charge and you owe nothing. After that it's $299/month.</p>
     <div class="hero-cta-group">
         <a href="tel:+13603996614" class="cta cta-primary cta-large" data-umami-event="demo-call">
             <i class="fas fa-phone"></i> Call the demo: (360) 399-6614
         </a>
         <a href="/schedule.html" class="cta cta-secondary">Book a 15-Minute Call</a>
     </div>
-    <p style="margin-top: 1rem; color: var(--text-muted);">It's a demo line. Book a pretend furnace repair and try to trip it up.</p>
+    <p style="margin-top: 1rem; color: var(--text-muted);">The demo line is what your customers hear. Book a pretend furnace repair and try to trip it up. Then <a href="#your-end">see what lands on your end</a>: the calendar booking and the email summary.</p>
 </div>
 
 <section class="who-section">
@@ -45,7 +62,7 @@ contact_href: "#contact"
             </div>
             <div class="pain-item">
                 <i class="fas fa-bed"></i>
-                <p>You answer the phone yourself at midnight because the alternative is losing a $400 service call. Or a full replacement.</p>
+                <p>You answer the phone yourself at midnight because the alternative is losing the service call to the next shop that answers.</p>
             </div>
         </div>
         <p class="who-note">One booked service call a month pays for this.</p>
@@ -81,17 +98,47 @@ contact_href: "#contact"
     </div>
 </section>
 
+<section class="your-end" id="your-end">
+    <div class="container">
+        <h2>What lands on your end</h2>
+        <p class="section-intro">The demo line lets you hear the caller's side. This is the owner's side of the same kind of call: the appointment on your calendar and the summary in your inbox. Example with a made-up caller.</p>
+        <div class="end-grid">
+            <div class="end-card">
+                <div class="end-card-label"><i class="fas fa-envelope"></i> Email summary</div>
+                <p class="end-subject">New booking: no heat, Sedro-Woolley, Tue 8:00–10:00 AM</p>
+                <dl class="end-fields">
+                    <dt>Caller</dt><dd>Dana Miller · (360) 555-0142</dd>
+                    <dt>Address</dt><dd>412 Example St, Sedro-Woolley</dd>
+                    <dt>Problem</dt><dd>Furnace stopped blowing warm air around 9 PM. Thermostat is set to heat. Two kids at home.</dd>
+                    <dt>Urgency</dt><dd><strong>Urgent: no heat.</strong> No gas smell, no CO alarm.</dd>
+                    <dt>Booked</dt><dd>Tue, 8:00–10:00 AM (first open window)</dd>
+                    <dt>Call</dt><dd>9:47 PM · 3 min 12 s · recording and transcript attached</dd>
+                </dl>
+            </div>
+            <div class="end-card">
+                <div class="end-card-label"><i class="fas fa-calendar-check"></i> Your calendar</div>
+                <div class="end-event">
+                    <p class="end-event-time">Tuesday · 8:00–10:00 AM</p>
+                    <p class="end-event-title">NO HEAT · Dana Miller · 412 Example St</p>
+                    <p class="end-event-notes">(360) 555-0142. Furnace not blowing warm air since about 9 PM, thermostat on heat. Booked by the After-Hours Receptionist Agent at 9:50 PM.</p>
+                </div>
+                <p class="end-note">Booked into the first open window on your real schedule, with the caller's own words attached so your tech knows what to bring.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
 <section class="pricing-section" id="pricing">
     <div class="container">
         <h2>Pricing</h2>
-        <p class="section-intro">One price. No setup fee, no contract, no separate usage bill. Cancel anytime, 30-day money-back.</p>
+        <p class="section-intro">Your first month is free. Use it on real calls, and if it isn't earning its keep, cancel before the first charge and you owe nothing. After that it's $299/month, with no setup fee and no contract.</p>
         <div class="pricing-grid" style="max-width: 700px; margin: 0 auto;">
             <div class="pricing-card featured">
-                <h3>After-Hours AI Receptionist</h3>
+                <h3>After-Hours Receptionist Agent</h3>
                 <div class="pricing-amount">
-                    <span class="price">$299/month</span>
+                    <span class="price">First month free · then $299/month</span>
                 </div>
-                <p class="pricing-desc">Includes 300 minutes of calls a month (about 100 after-hours calls). Over that, $0.25 a minute. You control it: forward your phone after hours only, when the line is busy, or all the time.</p>
+                <p class="pricing-desc">The $299 covers 300 call minutes a month, about 100 after-hours calls. In a busier month, minutes past 300 are $0.25 each. You control it: forward your phone after hours only, when the line is busy, or all the time.</p>
                 <ul class="pricing-features">
                     <li><i class="fas fa-check"></i> $0 setup. We learn your services, service area, hours and booking rules, then test it with you.</li>
                     <li><i class="fas fa-check"></i> Answers in your company's name, 24/7</li>
@@ -99,10 +146,9 @@ contact_href: "#contact"
                     <li><i class="fas fa-check"></i> Email summary of every call, recording and transcript kept</li>
                     <li><i class="fas fa-check"></i> Gas-smell and emergency handling built in</li>
                     <li><i class="fas fa-check"></i> Script changes and a monthly call report included</li>
-                    <li><i class="fas fa-check"></i> Month-to-month, cancel anytime, 30-day money-back</li>
+                    <li><i class="fas fa-check"></i> Month-to-month after the free first month; cancel anytime</li>
                 </ul>
                 <a href="/schedule.html" class="cta cta-primary">Book a 15-Minute Call</a>
-                <p class="pricing-desc" style="margin-top: 1rem;"><strong>Founding offer:</strong> the first 5 shops get $249/month locked for 12 months, in exchange for a short testimonial.</p>
             </div>
         </div>
     </div>
@@ -145,17 +191,17 @@ contact_href: "#contact"
             <div class="why-item">
                 <i class="fas fa-map-marker-alt"></i>
                 <h3>Local</h3>
-                <p>Veteran-owned, based in Sedro-Woolley. We can meet in person anywhere in Skagit, Whatcom, Snohomish or Island County. One monthly bill and a person to call.</p>
+                <p>Veteran-owned, based in Sedro-Woolley. We can meet in person within 20 miles of 98284 and use Zoom to set up and support shops anywhere else. One monthly bill and a person to call.</p>
             </div>
             <div class="why-item">
                 <i class="fas fa-file-invoice-dollar"></i>
-                <h3>One price</h3>
-                <p>$299 a month, all-in. No setup fee, no per-call surprises, no contract.</p>
+                <h3>Simple pricing</h3>
+                <p>First month free, then $299 a month for up to 300 call minutes, and $0.25 a minute past that. No setup fee, cancel anytime.</p>
             </div>
             <div class="why-item">
                 <i class="fas fa-shield-alt"></i>
                 <h3>Safe by design</h3>
-                <p>Says the call is recorded, as Washington law requires. Gas smell or CO alarm gets "leave the house and call 911" and nothing else. Falls back to your voicemail if it can't answer.</p>
+                <p>Says the call is recorded, as Washington law requires. Gas smell or CO alarm gets "leave the house and call 911" and nothing else. Before it takes a real call, we test what happens on your line if it can't pick up.</p>
             </div>
         </div>
     </div>
@@ -187,11 +233,11 @@ contact_href: "#contact"
             </div>
             <div class="faq-item">
                 <h3>How long does setup take?</h3>
-                <p>About a week. We learn your services, service area, hours and booking rules, connect your calendar, and test it with you before it takes a customer call.</p>
+                <p>Under a week, and as little as 3 business days. We learn your services, service area, hours and booking rules, connect your calendar, and test it with you before it takes a customer call.</p>
             </div>
             <div class="faq-item">
                 <h3>What if it goes down?</h3>
-                <p>If the receptionist can't answer, the call falls through to your regular voicemail. That fallback is part of every setup.</p>
+                <p>Most phone providers can pass a forwarded call the agent doesn't answer on to a backup number, like your cell. Where your line supports that, we set it up and test it with you before the agent takes a real call, so you know exactly where a missed call goes.</p>
             </div>
             <div class="faq-item">
                 <h3>Who's behind it?</h3>
@@ -203,8 +249,8 @@ contact_href: "#contact"
 
 <section class="contact-options" id="contact">
     <div class="container">
-        <h2 style="text-align: center;">Hear it before you buy it</h2>
-        <p class="section-intro">Call the demo and book a pretend furnace repair. Then book 15 minutes with us and we'll set it up for your shop.</p>
+        <h2 style="text-align: center;">See both sides before you start</h2>
+        <p class="section-intro">Call the demo to hear the customer side, and see <a href="#your-end">what lands on your end</a> above. Then book 15 minutes and we'll walk through how it would work for your shop.</p>
         <div class="contact-grid">
             <div class="contact-card">
                 <div class="contact-icon">
@@ -239,7 +285,7 @@ contact_href: "#contact"
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "DataNova Consulting LLC",
-  "description": "After-hours AI receptionist for HVAC and trades in NW Washington. Answers in the company's name, books the job, emails the owner a summary. $299/month, no setup fee.",
+  "description": "After-hours receptionist agent for HVAC and trades in NW Washington. Answers in the company's name, books the job and emails the owner a summary. First month free, then $299/month.",
   "url": "https://datanovaconsulting.com",
   "telephone": "+1-360-399-6614",
   "email": "sales@datanovaconsulting.com",
@@ -247,7 +293,7 @@ contact_href: "#contact"
   "address": {"@type": "PostalAddress", "addressLocality": "Sedro-Woolley", "addressRegion": "WA", "addressCountry": "US"},
   "makesOffer": {
     "@type": "Offer",
-    "name": "After-Hours AI Receptionist",
+    "name": "After-Hours Receptionist Agent",
     "price": "299",
     "priceCurrency": "USD",
     "priceSpecification": {"@type": "UnitPriceSpecification", "price": "299", "priceCurrency": "USD", "billingDuration": "P1M"}

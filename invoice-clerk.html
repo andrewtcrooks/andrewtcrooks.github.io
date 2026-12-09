@@ -1,0 +1,80 @@
+---
+layout: default
+title: Invoice Clerk Agent | DataNova Consulting
+description: A managed cloud invoice agent that reads supplier invoices from email, files the source document, enters the bill and reports exceptions. First month free.
+---
+
+<style>
+    .invoice-hero { max-width: 950px; margin: 0 auto; }
+    .invoice-flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
+    .invoice-step { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem; }
+    .invoice-step span { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--primary-color); color: white; font-weight: 700; margin-bottom: .75rem; }
+    .proof-panel { max-width: 850px; margin: 0 auto; padding: 1.5rem; border-left: 4px solid var(--primary-color); background: var(--card-bg); }
+    .report-card { max-width: 820px; margin: 1.5rem auto 0; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem 1.4rem; }
+    .report-label { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--primary-color); margin-bottom: .75rem; }
+    .report-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+    .report-list li { padding: .55rem .75rem; border-radius: 8px; border-left: 4px solid #22c55e; background: rgba(127, 127, 127, .08); overflow-wrap: anywhere; }
+    .report-list li.review { border-left-color: #f59e0b; }
+    .report-list li::before { content: none; display: none; }
+    @media (max-width: 800px) { .invoice-flow { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 520px) { .invoice-flow { grid-template-columns: 1fr; } }
+</style>
+
+<div class="hero invoice-hero">
+    <p style="color: var(--primary-color); font-weight: 700; text-transform: uppercase;">Available now</p>
+    <h1>Supplier invoices enter themselves.</h1>
+    <p>The Invoice Clerk Agent watches the invoice inbox, reads each supplier PDF, files the original document, enters the bill in your accounting workflow and reports anything that needs a person.</p>
+    <p><a class="cta" href="mailto:sales@datanovaconsulting.com?subject=Invoice%20Clerk%20Agent%20workflow%20review">Book a workflow review</a></p>
+    <p style="color: var(--text-muted);">Your first month is free. Use it on real invoices before deciding whether to keep it.</p>
+</div>
+
+<section class="faq-section">
+    <div class="container" style="max-width: 1100px;">
+        <h2 style="text-align: center;">From inbox to books, with an audit trail</h2>
+        <div class="invoice-flow">
+            <div class="invoice-step"><span>1</span><h3>Read the inbox</h3><p>The agent identifies supplier invoices and receipts as they arrive instead of waiting for someone to download them.</p></div>
+            <div class="invoice-step"><span>2</span><h3>File the source</h3><p>It stores the original PDF in your document archive with the supplier, date and document type attached.</p></div>
+            <div class="invoice-step"><span>3</span><h3>Enter the bill</h3><p>It extracts the supplier, invoice number, dates, totals and the coding rules agreed during setup, then enters the record in your accounting workflow.</p></div>
+            <div class="invoice-step"><span>4</span><h3>Report exceptions</h3><p>You get a clear record of what was handled and what needs review. An unreadable or unusual invoice is surfaced, not silently skipped.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="why-us">
+    <div class="container" style="max-width: 900px;">
+        <h2 style="text-align: center;">What you see each day</h2>
+        <p class="section-intro">After each run you get a short report of what came in and what it did with each one. Example with made-up suppliers.</p>
+        <div class="report-card">
+            <div class="report-label"><i class="fas fa-file-invoice-dollar"></i> Invoice Clerk Agent · Tuesday</div>
+            <ul class="report-list">
+                <li class="ok"><b>Entered</b> Cascade Office Supply · INV-20418 · $86.40 · due Dec 22 · PDF filed</li>
+                <li class="ok"><b>Entered</b> Northwest Fuel Co. · 7731 · $412.15 · paid by card · receipt attached</li>
+                <li class="ok"><b>Entered</b> Skagit Web Hosting · Dec subscription · $29.00 · PDF filed</li>
+                <li class="ok"><b>Filed only</b> Island Print &amp; Sign · quote, not an invoice · no bill created</li>
+                <li class="review"><b>Needs you</b> Bayside Hardware · scanned receipt too faint to read the total · original attached</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="why-us">
+    <div class="container" style="max-width: 900px;">
+        <h2 style="text-align: center;">A real workflow we already run</h2>
+        <div class="proof-panel">
+            <h3>DataNova uses this agent on its own invoices</h3>
+            <p>Our operating version reads invoice email, files source documents and enters supplier bills into ERPNext every day. A customer deployment is configured around that customer's inbox, document archive, accounting system and approval rules.</p>
+        </div>
+    </div>
+</section>
+
+<section class="faq-section">
+    <div class="container" style="max-width: 850px;">
+        <div class="faq-grid" style="grid-template-columns: 1fr;">
+            <div class="faq-item"><h3>Your own managed cloud agent</h3><p>Your organization receives a separate managed cloud deployment rather than sharing DataNova's books or documents. We operate and maintain the agent for you.</p></div>
+            <div class="faq-item"><h3>Accounting connections</h3><p>ERPNext is supported by the operating version. For another accounting system, we verify its API and your required approval path before promising the connection.</p></div>
+            <div class="faq-item"><h3>Control before automation</h3><p>You choose whether clean invoices are entered automatically or held for review. Exceptions stay visible, and the original document remains attached to the work record.</p></div>
+            <div class="faq-item"><h3>First month free</h3><p>We configure the workflow, then the free month starts when the agent is delivered and processing your real invoices. Cancel before the first charge if it does not save your team time. Ongoing pricing is set in the proposal after we review the inbox, accounting system and approval rules.</p></div>
+        </div>
+        <p style="text-align: center; margin-top: 2rem;"><a class="cta" href="mailto:sales@datanovaconsulting.com?subject=Invoice%20Clerk%20Agent%20workflow%20review">Review my invoice workflow</a></p>
+    </div>
+</section>

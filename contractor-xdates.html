@@ -18,6 +18,10 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
     .agent-message.assistant { justify-self: start; background: #1e293b; color: #e2e8f0; border-bottom-left-radius: 4px; }
     .agent-message strong { color: inherit; }
     .agent-memory { color: #94a3b8; font-size: .88rem; margin-top: .65rem; }
+    .agenda-list { display: grid; gap: .45rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+    .agenda-list li { padding: .55rem .7rem; border-radius: 8px; background: #0f172a; border: 1px solid #334155; }
+    .agenda-list b { color: #bfdbfe; }
+    .agenda-list li::before { content: none; display: none; }
     .workflow-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
     .workflow-step { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem; }
     .workflow-step span { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--primary-color); color: white; font-weight: 700; margin-bottom: .75rem; }
@@ -38,23 +42,33 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
     <h1>Your producers start with a plan—not another spreadsheet.</h1>
     <p>The Contractor Prospecting Agent turns Washington contractor insurance signals into a daily calling agenda, guides the work and remembers what happened. Your staff makes the calls and decisions.</p>
     <p><a class="cta" href="mailto:sales@datanovaconsulting.com?subject=Contractor%20Prospecting%20Agent%20walkthrough">Ask to see the guided workflow</a></p>
-    <p class="hero-note">For independent insurance agencies serving contractors in Skagit, Whatcom, Snohomish and Island counties.</p>
+    <p class="hero-note">For independent insurance agencies serving contractors in Skagit, Whatcom, Snohomish and Island counties. Your whole office shares one agent on your own organization page, up to 10 people included. First month free, then from $99/month.</p>
 </div>
 
 <section class="agent-demo" aria-label="Example conversation with the Contractor Prospecting Agent">
     <div class="agent-window">
         <div class="agent-window-bar">
-            <strong>Contractor Prospecting Agent</strong>
+            <strong>Contractor Prospecting Agent · Example agenda with fictional names</strong>
             <span class="agent-window-status">● Ready</span>
         </div>
         <div class="agent-chat">
             <div class="agent-message user">What is on the agenda today?</div>
             <div class="agent-message assistant">
-                <strong>Start with these 8 calls.</strong> Three contractors are inside 60 days of renewal, two need follow-ups from yesterday and three are newly licensed in your target trades. I will give you the context and next step for each one.
+                <strong>Start with these 8 calls.</strong>
+                <ul class="agenda-list">
+                    <li><b>1. North County Heating</b> — 42 days to renewal; ask for the owner.</li>
+                    <li><b>2. Valley Plumbing</b> — callback promised today at 10:00 AM.</li>
+                    <li><b>3. Island Mechanical</b> — newly licensed; no prior contact.</li>
+                    <li><b>4. Summit HVAC</b> — quote follow-up due from Tuesday.</li>
+                    <li><b>5. Cedar Electric</b> — 58 days to renewal; assigned to Maya.</li>
+                    <li><b>6. Sound Sheet Metal</b> — newly licensed in your target trade.</li>
+                    <li><b>7. Cascade Refrigeration</b> — prior voicemail; try once more today.</li>
+                    <li><b>8. Bayview Controls</b> — 63 days to renewal; assigned to Jordan.</li>
+                </ul>
                 <div class="agent-memory">I remembered yesterday's outcomes even though this is a new chat.</div>
             </div>
             <div class="agent-message user">The first one renewed with their current agent. Not interested.</div>
-            <div class="agent-message assistant">Recorded. I will take them out of today's queue and move you to the next call. The next contractor has no prior contact history and renews sooner.</div>
+            <div class="agent-message assistant">Recorded. North County Heating is off the list until next year's renewal. Next up: Valley Plumbing. You promised them a call back at 10:00 AM.</div>
             <div class="agent-message user">How did this week go?</div>
             <div class="agent-message assistant">Here is your weekly summary: calls completed, responses, follow-ups due and contractors that moved to quoting. I can also show where the team stopped and what should happen next.</div>
         </div>
@@ -92,6 +106,17 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
 
 <section class="why-us">
     <div class="container" style="max-width: 900px;">
+        <h2 style="text-align: center;">One agency workspace for the whole team</h2>
+        <p class="section-intro">Your agency gets its own organization page. Each employee signs in with an individual account, works from the same prospect history and sees the next calls assigned to them.</p>
+        <div class="human-loop">
+            <h3>Up to 10 employee accounts included</h3>
+            <p>The shared agent hands the next prospect to the right employee, keeps two people from calling the same contractor and keeps every outcome where the whole office can see it. Bigger team? Each employee account past 10 is $10/month.</p>
+        </div>
+    </div>
+</section>
+
+<section class="why-us">
+    <div class="container" style="max-width: 900px;">
         <h2 style="text-align: center;">New chat, same working memory</h2>
         <p class="section-intro">Chats are saved so your team can revisit them, but the workflow does not depend on finding an old thread. Start a new chat and the agent recalls the important prospect history, commitments, exclusions and follow-ups it needs to continue the work.</p>
         <div class="human-loop">
@@ -110,16 +135,16 @@ description: A guided AI prospecting workspace for Northwest Washington insuranc
             </div>
             <div class="faq-item">
                 <h3>What your team sees</h3>
-                <p>A private browser-based chat workspace, saved conversations, a fresh-chat memory of important prior information and a guided daily queue. Staff can ask questions in ordinary language instead of filtering and rebuilding spreadsheets, including a plain-language summary of calls made, outcomes, follow-ups due and pipeline movement whenever they ask for one.</p>
+                <p>A private organization page with individual employee accounts, saved conversations, fresh-chat memory of important prior information and a guided daily queue. Up to 10 employees can work from the same agent and shared prospect history without duplicating calls; more are $10/month each. Staff can ask for a plain-language summary of calls, outcomes, follow-ups and pipeline movement at any time.</p>
             </div>
             <div class="faq-item">
                 <h3>What this is meant to improve</h3>
                 <p>Consistent prospecting, timely follow-up and the number of useful attempts your team completes. It is a workflow tool, not a promise that a contractor will buy or switch coverage.</p>
             </div>
             <div class="faq-item">
-                <h3>Three-month access</h3>
-                <p><strong>One county: $399. All four counties: $649.</strong></p>
-                <p>Either option covers three months of agent access and refreshed contractor records. Paid up front by invoice; Washington sales tax is added. We configure your counties, target trades and existing-client exclusions before your service starts.</p>
+                <h3>Monthly access</h3>
+                <p><strong>Your first month is free. After that: $99/month for one county or $199/month for all four local counties.</strong></p>
+                <p>Cancel anytime. Both options include refreshed contractor records, your private organization page and up to 10 employee accounts. Each additional employee account is $10/month. The four-county plan covers Skagit, Whatcom, Island and Snohomish counties. We configure your counties, target trades and existing-client exclusions before your service starts.</p>
             </div>
             <div class="faq-item">
                 <h3>Who we are</h3>

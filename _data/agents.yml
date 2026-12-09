@@ -6,7 +6,7 @@
 #   name         card heading
 #   id           anchor on the Agents page (/agents.html#id), lowercase, no spaces
 #   group        business | government (the section the card appears in)
-#   status       available | pilot | building
+#   status       available | building
 #   badge        short label shown on the card for that status
 #   icon         Font Awesome solid icon name (the "fas" class is added by the template)
 #   job          the one job it does, one sentence
@@ -17,7 +17,7 @@
 #   link_text    label of the card's one link
 #   page         true when url is a page of this site (adds it to sitemap.xml)
 
-- name: After-Hours Receptionist
+- name: After-Hours Receptionist Agent
   id: receptionist
   group: business
   status: available
@@ -51,11 +51,11 @@
   link_text: See the guided workflow
   page: true
 
-- name: Invoice Clerk
+- name: Invoice Clerk Agent
   id: invoice-clerk
   group: business
-  status: pilot
-  badge: Pilot spots open
+  status: available
+  badge: Available now
   icon: fa-file-invoice-dollar
   job: Reads supplier invoices as they arrive by email, files the PDF and enters the bill in your books.
   audience: Small businesses and solo consultants who type in supplier invoices by hand.
@@ -64,9 +64,9 @@
     - Runs on our own books every day (ERPNext)
     - Files each PDF where you can find it again
     - Reports every invoice it handled and every one it could not read
-  url: "mailto:sales@datanovaconsulting.com?subject=Invoice%20Clerk%20pilot"
-  link_text: Ask about a pilot
-  page: false
+  url: /invoice-clerk.html
+  link_text: See how it works
+  page: true
 
 - name: Bid Scout
   id: bid-scout
