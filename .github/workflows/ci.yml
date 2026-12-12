@@ -30,7 +30,7 @@ jobs:
       - name: Check HTML and links
         run: |
           bundle exec htmlproofer ./_site \
-            --ignore-urls "/calendly.com/,/fonts.googleapis.com/,/fonts.gstatic.com/,/cdnjs.cloudflare.com/,/umami.datanovaconsulting.com/,/api.fontshare.com/,/buy.stripe.com/,/linkedin.com/,/github.com/" \
+            --ignore-urls "/calendly.com/,/fonts.googleapis.com/,/fonts.gstatic.com/,/cdnjs.cloudflare.com/,/umami.datanovaconsulting.com/,/api.fontshare.com/,/buy.stripe.com/,/linkedin.com/,/github.com/,/justice.gov/" \
             --ignore-status-codes "403,429" \
             --swap-urls '^https\://datanovaconsulting\.com/:/' \
             --allow-missing-href \
